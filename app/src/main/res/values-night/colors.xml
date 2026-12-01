@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- En modo oscuro el splash usa un azul más profundo. -->
+    <color name="fondo_splash">#FF0F2747</color>
+</resources>

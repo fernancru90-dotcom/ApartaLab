@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ApartaLab</string>
+    <string name="lema">Reserva laboratorios, proyectores y canchas de tu escuela</string>
+    <string name="descripcion_logo">Logotipo de ApartaLab: un calendario con una palomita</string>
+</resources>

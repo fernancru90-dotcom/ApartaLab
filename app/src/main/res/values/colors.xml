@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores de marca usados por el ícono y la pantalla de inicio (splash). -->
+    <color name="marca_azul">#FF1F5AA6</color>
+    <color name="marca_azul_oscuro">#FF0D3B73</color>
+    <color name="marca_ambar">#FFFFC94A</color>
+    <color name="blanco">#FFFFFFFF</color>
+    <color name="fondo_splash">#FF1F5AA6</color>
+</resources>

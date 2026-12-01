@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Tema base de la app: Compose dibuja todo, así que basta con uno sin barra de acción. -->
+    <style name="Theme.ApartaLab" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Tema del splash (API SplashScreen). Al terminar, la actividad cambia a Theme.ApartaLab. -->
+    <style name="Theme.ApartaLab.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/fondo_splash</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.ApartaLab</item>
+    </style>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Primer plano del ícono: calendario blanco con encabezado ámbar y una palomita azul.
+     Todo queda dentro de la zona segura (círculo de 66 dp al centro). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Hoja del calendario -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M37,36h34a5,5 0,0 1,5 5v30a5,5 0,0 1,-5 5h-34a5,5 0,0 1,-5 -5v-30a5,5 0,0 1,5 -5z" />
+    <!-- Encabezado -->
+    <path
+        android:fillColor="#FFFFC94A"
+        android:pathData="M37,36h34a5,5 0,0 1,5 5v6h-44v-6a5,5 0,0 1,5 -5z" />
+    <!-- Argollas -->
+    <path
+        android:fillColor="#FF0D3B73"
+        android:pathData="M43,31a2,2 0,0 1,2 2v6a2,2 0,0 1,-4 0v-6a2,2 0,0 1,2 -2z" />
+    <path
+        android:fillColor="#FF0D3B73"
+        android:pathData="M65,31a2,2 0,0 1,2 2v6a2,2 0,0 1,-4 0v-6a2,2 0,0 1,2 -2z" />
+    <!-- Palomita -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF1F5AA6"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M44,61l7,7l13,-13" />
+</vector>
